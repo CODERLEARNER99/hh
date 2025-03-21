@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HomeHunters</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans">
+
+  <!-- Navbar -->
+  <header class="bg-white shadow-md fixed top-0 left-0 w-full z-50">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
+      <h1 class="text-xl font-bold text-gray-800">HomeHunters</h1>
+      <nav class="space-x-4 hidden md:block">
+        <a href="#servicios" class="text-gray-700 hover:text-blue-500">Servicios</a>
+        <a href="#nosotros" class="text-gray-700 hover:text-blue-500">Nosotros</a>
+        <a href="#contacto" class="text-gray-700 hover:text-blue-500">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="h-screen bg-cover bg-center flex items-center justify-center" style="background-image: url('https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1950&q=80');">
+    <div class="bg-black bg-opacity-50 p-8 rounded-xl text-center text-white max-w-xl">
+      <h2 class="text-4xl font-bold mb-4">Encontrá tu hogar ideal</h2>
+      <p class="mb-6">Asesoría personalizada en compra y venta de inmuebles en Paraguay.</p>
+      <a href="#contacto" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-semibold transition">Contactanos</a>
+    </div>
+  </section>
+
+  <!-- Servicios -->
+  <section id="servicios" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-4">
+      <h3 class="text-3xl font-bold text-center mb-12">Nuestros Servicios</h3>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="bg-gray-100 p-6 rounded-lg shadow-md text-center">
+          <h4 class="text-xl font-semibold mb-2">Compra</h4>
+          <p>Te ayudamos a encontrar la propiedad perfecta para vos o tu familia.</p>
+        </div>
+        <div class="bg-gray-100 p-6 rounded-lg shadow-md text-center">
+          <h4 class="text-xl font-semibold mb-2">Venta</h4>
+          <p>Maximizamos el valor de tu propiedad y te conectamos con compradores reales.</p>
+        </div>
+        <div class="bg-gray-100 p-6 rounded-lg shadow-md text-center">
+          <h4 class="text-xl font-semibold mb-2">Alquiler</h4>
+          <p>Gestionamos alquileres de forma segura y efectiva.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Nosotros -->
+  <section id="nosotros" class="py-20 bg-blue-50">
+    <div class="max-w-4xl mx-auto px-4 text-center">
+      <h3 class="text-3xl font-bold mb-6">¿Quiénes Somos?</h3>
+      <p class="text-gray-700 leading-relaxed">
+        En HomeHunters, somos expertos en el mercado inmobiliario paraguayo. Con años de experiencia, ofrecemos un servicio humano, transparente y profesional para ayudarte a tomar las mejores decisiones en bienes raíces.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="py-20 bg-white">
+    <div class="max-w-3xl mx-auto px-4">
+      <h3 class="text-3xl font-bold text-center mb-8">Contáctanos</h3>
+      <form class="space-y-6">
+        <input type="text" placeholder="Nombre" class="w-full border border-gray-300 rounded-lg px-4 py-2" required />
+        <input type="email" placeholder="Correo" class="w-full border border-gray-300 rounded-lg px-4 py-2" required />
+        <textarea placeholder="Mensaje" rows="4" class="w-full border border-gray-300 rounded-lg px-4 py-2" required></textarea>
+        <button type="submit" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-semibold w-full">Enviar Mensaje</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white text-center py-6 mt-20">
+    &copy; 2025 HomeHunters. Todos los derechos reservados.
+  </footer>
+
+</body>
+</html>
